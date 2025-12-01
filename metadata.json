@@ -1,0 +1,5 @@
+{
+  "name": "KaraokeGenius AI",
+  "description": "Transform any song into a karaoke track. Upload MP3/WAV files to remove vocals using advanced phase cancellation and generate synchronized lyrics using Google Gemini AI.",
+  "requestFramePermissions": []
+}
